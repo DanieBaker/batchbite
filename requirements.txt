@@ -1,0 +1,6 @@
+flask>=3.0
+waitress>=3.0
+# On Raspberry Pi OS these are best installed with apt (see README):
+#   python3-opencv  python3-pyzbar  (plus libzbar0 and tesseract-ocr)
+opencv-python-headless>=4.8; platform_machine != "aarch64" and platform_machine != "armv7l"
+pyzbar>=0.1.9

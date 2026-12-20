@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>BatchBite</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div id="app">
+    <header class="top">
+      <button class="btn ghost" id="nav-back" aria-label="Back"><span class="icon">‹</span></button>
+      <div class="title" id="title">BatchBite</div>
+      <button class="btn ghost" id="nav-ocr" aria-label="Label queue"><span class="icon">🏷️</span> <span id="ocr-badge"></span></button>
+      <button class="btn ghost" id="nav-home" aria-label="Home"><span class="icon">⌂</span></button>
+    </header>
+    <main id="view"></main>
+  </div>
+  <div id="toasts"></div>
+  <div id="kb"></div>
+  <script src="/static/keyboard.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
